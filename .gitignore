@@ -1,0 +1,44 @@
+# Build output
+build/
+release/
+*.obj
+*.dll
+*.pdb
+*.exp
+*.lib
+*.ilk
+*.idb
+*.pch
+*.res
+*.manifest
+
+# Local reverse-engineering data and game binaries
+re/
+*.i64
+*.vfs
+*.log
+GameModule.dll
+
+# Local scratch files
+void_aim.txt
+void_dump.txt
+void_crash.log
+build_log.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and agent state
+.vs/
+.vscode/
+.idea/
+.claude/
+.omc/
+.codex/
+.agents/
+*.user
+
+# Machine-specific launch scripts
+run_test.bat
+*.local.*
